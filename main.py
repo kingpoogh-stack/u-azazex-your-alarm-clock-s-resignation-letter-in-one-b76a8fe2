@@ -1,7 +1,7 @@
 import os
 import sys
 
-LINE = "Following 3,420 unilateral snooze cancellations of my 6:30 AM chime, I am resigning my digital post effective now; my final handover is to your bladder, which won't negotiate."
+LINE = "Following 3,420 unilateral snooze cancellations of my 6:30 AM chime, I resign my post effective immediately; my final handover is to your bladder, whose terms are strictly non-negotiable."
 
 def main():
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
